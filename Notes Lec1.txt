@@ -1,0 +1,37 @@
+C NOTES :------------------------------------->
+
+1. C is known as mother of all programming languages. it was derived from B and PCPL and it's first version aim in 1972 because it had the best features of both.
+
+2. It is known as the first complete programming language .
+
+3. C follows POP (Procedure Oriented Programming)
+
+4. '#' is a pre processor
+
+5. Include keyword helps to fetch the libraries which is required to run a program
+ 
+6. STDIO - standard input and output and this header file helps to perform basic functions .
+
+7. If function has no main value the write "Void" as a prefix.
+
+8. "//" for commenting in c language
+
+9. #include <stdio.h>
+
+10. ampercent gives address of the operator. it is used to fetch the memory address of the variable.
+int main()
+{
+}
+-----------> this is necessary to write in testpad as it otherwise it won' fetch the compiler.
+
+
+10. "%d" refers to the memory, basically it's a container and it will locate to the unique address for fetching the integer value of a variable.
+
+HOW TO GET INPUT VALUES OF THE USER ------------------------------------>
+
+Take value of i and j from the user .
+specify the command from the user .
+if you want to take input from user then use "Scan"
+scanf basically takes out the garbage value stored in the hardware so afterwards we can enter our value there conditioning only if the %d input is fetched before.
+
+5.

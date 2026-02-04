@@ -1,0 +1,14 @@
+VARIABLES ------------------->
+variables are containers for storing data values .
+
+General rules for naming variables ------------>
+
+The general rules for naming variables are :
+names can obtain letters , digits, and underscores.
+names must begin with a letter or an underscore(_).
+names are case sensitive (myVar and myvar are different variables)
+names cannot contain whitespaces or special characters like !,@,#,etc.
+reserved words(such as int) cannot be used as names.
+
+2. command to take upto which decimal number is :-
+   printf("%.2f\n",myFLoatNum); ---> only shows 2 digits
